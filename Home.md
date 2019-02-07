@@ -3,7 +3,7 @@
 ***
 	
 	
-```css.line-numbers
+```css .line-numbers
 #button {
     border: none;
 }
@@ -11,7 +11,7 @@
 
 😄
 
-```javascript {.line-numbers}
+```javascript line-numbers
 
 $(function () {
 
