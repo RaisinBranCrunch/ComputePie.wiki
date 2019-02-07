@@ -3,7 +3,7 @@
 ***
 	
 	
-```scss
+```css
 #button {
     border: none;
 }
