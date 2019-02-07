@@ -11,7 +11,7 @@
 
 😄
 
-```javascript line-numbers
+```javascript .line-numbers
 
 $(function () {
 
