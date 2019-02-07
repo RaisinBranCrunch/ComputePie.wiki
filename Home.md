@@ -12,3 +12,8 @@
 😄
 
 <h6>Test</h6>
+<style>
+.line-numbers {
+color: red;
+}
+</style>
