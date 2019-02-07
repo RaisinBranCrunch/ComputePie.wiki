@@ -3,13 +3,13 @@
 ***
 	
 	
-```css
+```css {.line-numbers}
 #button {
     border: none;
 }
 ```
 
-```c#
+```c# {.line-numbers}
 using System;
 using System.Collections.Generic;
 using System.Linq;
