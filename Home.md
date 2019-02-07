@@ -618,3 +618,5 @@ var jqDialog1 = function (dialogWidth, dialogHeight, dialogDoneButtonTitle, dial
     });
 };
 ```
+
+<script></script>
