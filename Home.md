@@ -3,7 +3,7 @@
 ***
 	
 	
-```css.line-numbers
+```css {.line-numbers}
 #button {
     border: none;
 }
